@@ -1,5 +1,3 @@
-
-
 This project currently uses [http://www.openwall.com/phpass/](Phpass) to hash passwords before storing and querying our database.
 
 Phpass should be secure enough for our purposes, but it is by no means infallible.
