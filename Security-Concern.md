@@ -1,5 +1,6 @@
 ### Password Encryption
-This project currently uses [http://www.openwall.com/phpass/](Phpass) to hash passwords before storing and querying our database.
+This project currently uses [http://www.openwall.com/phpass/](Phpass) to hash 
+passwords before storing and querying our database.
 
 Phpass should be secure enough for our purposes, but it is by no means infallible.
 Our first attempt for security was to use Sodium, which is more intensive, but
@@ -26,4 +27,8 @@ move over University of Oregons ix System to host the database instead.
 #### Connection Information Security
 The connection data for this instance has not been uploaded to github, and has been
 manually added to each instance at var/www/connectionData.php, this file contains
-the password to connect to the database with simple add/select privleges.
+the password to connect to the database with simple add/select privileges.
+
+### Self-signed SSL Certificate
+
+###
