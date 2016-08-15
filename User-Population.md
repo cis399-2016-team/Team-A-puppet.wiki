@@ -1,1 +1,6 @@
-a
+"User population will be students who are currently enrolled in CIS 399 and some friends (and my parents becuase I want to somewhat show off to them :). Support issues will fall into the two categories of Game Issues and Account Management. The game may have several bugs, including not having a built-in reset function where users may only be able to reset through reloading the page. This, as well as any other bugs found in the game will be an inevitable part of the games "Alpha" release. The other side of support issues will be Account Management, which may be similar to our week 5 assignment, where we will have to deal with any issues that users have in creating or logging into their account."
+
+Comment:
+Our project's effect is mainly to provide a playable web game on the standpoints of users. However, application deployment and maintenance, and account and server management are lessons that a system administrator may not step over. This final project definitely provides a huge number of lessons for us through practice.
+
+We use Github build-in issue report system to collect feedback from users. The links (for both account issue and game bug) are embedded in project login page. One main user support issue is that we don't offer "find lost password" at this point; users can only create a new account if they lost password. However, this project might have a lot of potential issues due to time constraint but definitely served as a finely-working prototype.
