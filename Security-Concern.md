@@ -41,4 +41,5 @@ web application is blocked by java security settings by default. To launch the g
 have to add the web address to trusted list in java control panel. (For more information,
 please refer to "User Manual" tab.) Still, a certificate from trusted-party should be used 
 in long run. 
+
 "Applet works locally but not online, and then works in http but not https." - by Zhibin
