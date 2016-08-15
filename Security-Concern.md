@@ -29,6 +29,8 @@ The connection data for this instance has not been uploaded to github, and has b
 manually added to each instance at var/www/connectionData.php, this file contains
 the password to connect to the database with simple add/select privileges.
 
-### Self-signed SSL Certificate
-
-###
+### Self-signed SSL Certificate & HTTPS
+Even though our project now can be visited through https rather than http, a self-signed
+SSL certificate is not enough to be trusted and so majority of browsers would prompt to 
+ask whether trust the certificate. A certificate from third-trusted-party should be 
+considered to use in long run.
