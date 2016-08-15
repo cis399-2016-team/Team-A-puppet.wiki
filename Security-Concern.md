@@ -34,3 +34,10 @@ Even though our project now can be visited through https rather than http, a sel
 SSL certificate is not enough to be trusted and so majority of browsers would prompt to 
 ask whether trust the certificate. A certificate from third-trusted-party should be 
 considered to use in long run.
+
+### Self-signed JAR Applet
+Application deployment in real life has a lot of security concerns. A self-signed java 
+web application is blocked by java security settings by default. To launch the game, users
+have to add the web address to trusted list in java control panel. (For more information,
+please refer to "User Manual" tab.) Still, a certificate from trusted-party should be used 
+in long run. 
