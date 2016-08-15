@@ -24,13 +24,23 @@ Browser Requirement:
 Tutorial:
 
     ***IMPORTANT***
-    You need to add "https://ec2-52-36-169-138.us-west-2.compute.amazonaws.com/BirdSim.php" to your Java trusted list through the security tab in Java Control Panel; otherwise the game will be blocked by your Java default settings. 
+    You need to add "https://ec2-52-36-169-138.us-west-2.compute.amazonaws.com/BirdSim.php" to your Java trusted list 
+    through the security tab in Java Control Panel; otherwise the game will be blocked by your Java default settings. 
 
     1. Sign up an account 
     2. Log in with the account you just created
     3. If confirmed, you will be directed to game page whose title is "Welcome to Bird Sim"
     4. Enable Java Plugin when prompted
     5. Enjoy the game!
+
+### Reset Game
+
+    The current release does not have a built-in reset function. Therefore, the procedure to reset a game is tedious.
+    There are two solutions:
+    1. Completely quit firefox browser and then restart all processes over again to load the game. (not recommended)
+    2. a Open "System Preferences" and then click "Java" to open Java Control Panel;
+       b Choose "Show console" under "Java Console" group in "Advanced" tab of Java Control Panel;
+       c launch the game: press "x" in the console and then click reload in the bowser each time the game is over.
 
 ### Control
      Use of Keys:
