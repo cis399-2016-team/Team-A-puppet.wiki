@@ -9,7 +9,30 @@
 
 
 ***
+### System Requirements
 
+Java SE Runtime Environment (JRE):
+
+    1.7 or above 
+   available at oracle:   
+   <http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html>
+
+Browser Requirement:
+
+    Please use Firefox to explore our project to gain best experience!
+
+Tutorial:
+
+    ***IMPORTANT***
+    You need to add "https://ec2-52-36-169-138.us-west-2.compute.amazonaws.com/BirdSim.php" to your Java trusted list through the security tab in Java Control Panel; otherwise the game will be blocked by your Java default settings. 
+
+    1. Sign up an account 
+    2. Log in with the account you just created
+    3. If confirmed, you will be directed to game page whose title is "Welcome to Bird Sim"
+    4. Enable Java Plugin when prompted
+    5. Enjoy the game!
+
+### Control
      Use of Keys:
            Use "W" or "UP" arrow key to control the bird to *jump*
            Use "S" or "DOWN" arrow key to control the bird to *dive*
