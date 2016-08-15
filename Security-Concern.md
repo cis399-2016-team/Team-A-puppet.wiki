@@ -42,4 +42,4 @@ have to add the web address to trusted list in java control panel. (For more inf
 please refer to "User Manual" tab.) Still, a certificate from trusted-party should be used 
 in long run. 
 
-"Applet works locally but not online, and then works in http but not https." - by Zhibin
+"Applet works locally but not online, and then works in http but not https."    -- by Zhibin
